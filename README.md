@@ -1,5 +1,11 @@
 # kgc: kubectl get containers
 
+This project has moved: <https://github.com/JesseGoodier/kutils#kgc>
+
+The bash script should still work.
+
+---
+
 The name `kgc` is because it is like the alias `kgp` for `kubectl get pods`
 
 `kgc` is to `k get containers` (if you don't alias k to kubectl, you should)
